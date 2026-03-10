@@ -1,0 +1,5 @@
+print("hello world")
+print("I like football and love cats!")
+print(4)
+print("I love to play \n")
+print("Drawing is fun!",6)
